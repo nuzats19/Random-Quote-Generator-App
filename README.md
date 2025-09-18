@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -67,3 +68,7 @@ export default tseslint.config([
   },
 ])
 ```
+=======
+# React-Certification-Code
+React Certification Code for FreeCodeCamp
+>>>>>>> 291cd0eda8eeea2a30f651dbb2e7f327052a1b0e
